@@ -12,7 +12,7 @@
 1. Click on **Platforms** Button.
 1. Install the **Espressif 32** platform.
 
-That's it! You have everything you need. Read **Opening the Project** below.
+That's it! You have everything you need. Read the next sections below.
 
 ## Visual Studio Code
 1. Get the Visual Studio Code IDE from : https://code.visualstudio.com/download
@@ -24,7 +24,7 @@ That's it! You have everything you need. Read **Opening the Project** below.
 1. Click on **Platforms** Button.
 1. Install the **Espressif 32** platform.
  
-That's it! You have everything you need. Read **Opening the Project** below.
+That's it! You have everything you need. Read the next sections below.
 
 ***
 
