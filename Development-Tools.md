@@ -44,14 +44,15 @@ Using PlatformIO in your favorite IDE :
 1. Uncomment the `//#define FIRSTBOOT` line in the main.cpp file.
    1. **This is required only the first time we upload the code to a new board.**
 1. Build the project.
-1. Hold the power button while uploading.
-   1. Upload the project to the board. 
+1. Hold the power button while uploading (you have 12 seconds to upload).
+   1. Click on **Upload** to upload the project to the board. 
    1. On success, release the power button.
+   1. On failure, redo this step.
 1. Make sure the led is flashing.
 1. Comment the `#define FIRSTBOOT` line again in the main.cpp file.
 1. Follow the **Standard Build & Upload** procedure.
 
-## Standard build & upload
+## Standard Build & Upload
 1. Make sure the OpenIMU-Minilogger hardware is connected to your USB port.
 1. Click on the **Build** button.
 1. Click on the **Upload** button.
