@@ -51,6 +51,7 @@ Using PlatformIO in your favorite IDE :
 1. Follow the **Standard Build & Upload** procedure.
 
 ## Standard build & upload
-1. Click on the build button
-1. Click on the upload button
+1. Make sure the OpenIMU-Minilogger hardware is connected to your USB port.
+1. Click on the **Build** button.
+1. Click on the **Upload** button.
 1. Enjoy!
