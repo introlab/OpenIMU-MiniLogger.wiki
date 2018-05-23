@@ -1,6 +1,6 @@
 # Installation
 
-[PlatformIO](https://platformio.org/) is an open source ecosystem for IoT development. You need to install it as a plugin from a supported Integrated Development Environment (IDE). Next sections will describe how to install the PlatformIO plugin from Visual Studio Code and Atom. They are the most popular IDE and are both free to download and great for development.
+[PlatformIO](https://platformio.org/) is an open source ecosystem for IoT development. You need to install it as a plugin from a supported Integrated Development Environment (IDE). Next sections will describe how to install the PlatformIO plugin from Atom or Visual Studio Code. They are the most popular IDE and are both free to download and great for development. Chose the IDE you prefer.
 
 ## Atom
 1. Get the Atom IDE from : https://atom.io/
