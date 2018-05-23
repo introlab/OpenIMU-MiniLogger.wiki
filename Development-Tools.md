@@ -44,7 +44,7 @@ Using PlatformIO in your favorite IDE :
 1.1 **This is required only the first time we upload the code to a new board.**
 1. Build the project.
 1. Hold the power button while uploading.
-1.1 Upload the project to the board. 
+1.1. Upload the project to the board. 
 1.1. On success, release the power button.
 1. Make sure the led is flashing.
 1. Comment the `#define FIRSTBOOT` line again in the main.cpp file.
@@ -52,4 +52,5 @@ Using PlatformIO in your favorite IDE :
 
 ## Standard build & upload
 1. Click on the build button
-1. 
+1. Click on the upload button
+1. Enjoy!
