@@ -10,8 +10,11 @@
 1. Click on the **PlatformIO Home** button (Little house).
 1. Click on **Platforms** Button.
 1. Install the **Espressif 32** platform.
-
+1. That's it! You have everything you need. Read **Opening the Project** below.
 
 ## Visual Studio Code
+1.
 
 
+## Opening the Project
+1. 
