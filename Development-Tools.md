@@ -6,6 +6,7 @@
 1. Get the Atom IDE from : https://atom.io/
 1. Go to the top menu and click **Atom->Preferences->Install**.
 1. Search and install package **platformio-ide**.
+1. Atom restart might be required before you can continue.
 1. Once installed you may have to install some additional packages that will be automatically suggested.
 1. Click on the **PlatformIO Home** button (Little house).
 1. Click on **Platforms** Button.
