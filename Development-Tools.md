@@ -8,15 +8,25 @@
 1. Search and install package **platformio-ide**.
 1. Atom restart might be required before you can continue.
 1. Once installed you may have to install some additional packages that will be automatically suggested.
-1. Click on the **PlatformIO Home** button (Little house).
+1. Click on the **PlatformIO Home** button (little house icon).
 1. Click on **Platforms** Button.
 1. Install the **Espressif 32** platform.
 
 That's it! You have everything you need. Read **Opening the Project** below.
 
 ## Visual Studio Code
-1.
+1. Get the Visual Studio Code IDE from : https://code.visualstudio.com/download
+1. Click on the Configuration icon on the bottom left.
+1. Click on **Manage Extensions**.
+1. Install the **PlatformIO IDE** extension.
+1. Once installed you may have to install some additional packages that will be automatically suggested.
+1. Click on the **PlatformIO Home** button (little house icon on the bottom toolbar).
+1. Click on **Platforms** Button.
+1. Install the **Espressif 32** platform.
+ 
+That's it! You have everything you need. Read **Opening the Project** below.
 
+## Clone the project with git
 
 ## Opening the Project
-1. 
+
