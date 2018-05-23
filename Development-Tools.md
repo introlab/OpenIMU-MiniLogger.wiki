@@ -26,7 +26,9 @@ That's it! You have everything you need. Read **Opening the Project** below.
  
 That's it! You have everything you need. Read **Opening the Project** below.
 
-## Clone the project with git
+## Clone or Download the Project 
+1. https://github.com/introlab/OpenIMU-MiniLogger
+1. Use the **dev** branch for now.
 
 ## Opening the Project
 
