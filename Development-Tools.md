@@ -27,9 +27,29 @@ That's it! You have everything you need. Read **Opening the Project** below.
 That's it! You have everything you need. Read **Opening the Project** below.
 
 ## Clone or Download the Project 
+1. Go to your development directory (Ex: dev, work, etc.)
 1. URL: https://github.com/introlab/OpenIMU-MiniLogger.git
 1. Use the **dev** branch for now : 
 `git clone -b dev https://github.com/introlab/OpenIMU-MiniLogger.git`
 
 ## Opening the Project
+Using PlatformIO in your favorite IDE :
+1. Open the directory : **OpenIMU-MiniLogger/Firmware** directory.
+1. Build the project using the build button (checkmark icon)
 
+
+## First time upload (for new boards)
+1. Make sure the OpenIMU-Minilogger hardware is connected to your USB port.
+1. Uncomment the `//#define FIRSTBOOT` line in the main.cpp file.
+1.1 **This is required only the first time we upload the code to a new board.**
+1. Build the project.
+1. Hold the power button while uploading.
+1.1 Upload the project to the board. 
+1.1. On success, release the power button.
+1. Make sure the led is flashing.
+1. Comment the `#define FIRSTBOOT` line again in the main.cpp file.
+1. Follow the **Standard Build & Upload** procedure.
+
+## Standard build & upload
+1. Click on the build button
+1. 
