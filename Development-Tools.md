@@ -58,3 +58,8 @@ Using PlatformIO in your favorite IDE :
 1. Click on the **Build** button.
 1. Click on the **Upload** button.
 1. Enjoy!
+
+
+## Serial Monitor Configuration
+1. Make sure RTS and DTR are off.
+2. Use 115200 baud rate.
