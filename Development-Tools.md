@@ -53,6 +53,7 @@ Using PlatformIO in your favorite IDE :
 1. Follow the **Standard Build & Upload** procedure.
 
 ## Standard Build & Upload
+1. [Make sure you have installed the FTDI driver (if required)](http://www.ftdichip.com/Drivers/VCP.htm)
 1. Make sure the OpenIMU-Minilogger hardware is connected to your USB port.
 1. Click on the **Build** button.
 1. Click on the **Upload** button.
