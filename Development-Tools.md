@@ -63,3 +63,5 @@ Using PlatformIO in your favorite IDE :
 ## Serial Monitor Configuration
 1. Make sure RTS and DTR are off.
 2. Use 115200 baud rate.
+Terminal Command :
+-> pio device monitor --baud 115200 --dtr 0 --rts 0 (--port COM5) 
