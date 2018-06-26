@@ -9,9 +9,16 @@ Information shown on the status screen :
 * **Date / Time** : Current date and time. Updated with the GPS data.
 * **Logging State** : _ON_ if we are currently writing on the SD Card. _OFF_ otherwise.
 
-## Buttons:
+## Buttons
 Pressing any button will lead you to the configuration menu. 
 * **Up** : Change menu selection up.
 * **Select** : Activate menu selection.
 * **Power / Down** :  If the device is shut down, this will turn on the device by holding the button for 1-2 seconds. The button is also used for the "down" action in the menus. Finally, holding this button more than 12 seconds will perform hard shutdown (battery disconnected from the CPU and system halt).
 * **Back** : Go back a level in the menus. From top level menu, this will lead to status screen.
+
+# Menus
+
+
+# Connecting to Computer
+
+# Known issues
