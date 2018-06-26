@@ -24,4 +24,4 @@ Pressing any button will lead you to the configuration menu.
 
 # Connecting to Computer
 
-# Known issues
+# Known Issues
