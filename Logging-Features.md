@@ -19,8 +19,8 @@ One second of logging data contains:
 
 **TOTAL = 1833 bytes / sec**
 
-1 hour of logging data = 6.29 MB
-1 day of logging data = 151.03 MB
-10 days of logging data = 1.47 GB
+* 1 hour of logging data = 6.29 MB
+* 1 day of logging data = 151.03 MB
+* 10 days of logging data = 1.47 GB
 
 Arduino firmware will last approximately 10 hours on a single charge.
