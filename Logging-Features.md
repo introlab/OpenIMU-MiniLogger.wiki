@@ -1,5 +1,4 @@
-Default firmware configuration.
-
+Warning, this is the default firmware configuration. This may change.
 
 One second of logging data contains:
 
@@ -7,7 +6,21 @@ One second of logging data contains:
 **4 bytes** -> Integer --> Unix time since epoch in seconds
 
 ### IMU
-**1800 bytes** -> Floats --> 9 axis x 4 bytes @ 50 Hz (G, deg/sec, uTesla)
+**1800 bytes** -> Floats --> 9 axis x 4 bytes  (G, deg/sec, uTesla) @ 50 Hz
 
 ### GPS
-** 13 bytes**  --> 1 Bool (GPS Fix), 3 Floats (latitude, longitude, altitude)
+**13 bytes**  --> 1 Bool (GPS Fix flag), 3 Floats (latitude, longitude, altitude) @ 1Hz
+
+### Barometer
+**8 bytes** --> Temperature (C), pressure (kPa) @ 1Hz
+
+### Power
+**8 bytes** --> Voltage (V), Current (A) @ 1Hz
+
+**TOTAL = 1833 bytes / sec**
+
+1 hour of logging data = 6.29 MB
+1 day of logging data = 151.03 MB
+10 days of logging data = 1.47 GB
+
+Arduino firmware will last approximately 10 hours on a single charge.
