@@ -16,8 +16,11 @@ Pressing any button will lead you to the configuration menu.
 * **Power / Down** :  If the device is shut down, this will turn on the device by holding the button for 1-2 seconds. The button is also used for the "down" action in the menus. Finally, holding this button more than 12 seconds will perform hard shutdown (battery disconnected from the CPU and system halt).
 * **Back** : Go back a level in the menus. From top level menu, this will lead to status screen.
 
+# Shutdown Screen
+
 # Menus
 
+# Start/Stop Logging Data
 
 # Connecting to Computer
 
