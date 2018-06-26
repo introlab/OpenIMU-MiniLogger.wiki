@@ -14,7 +14,7 @@
 
 That's it! You have everything you need. Read the next sections below.
 
-## Visual Studio Code
+## Visual Studio Code (Recommended)
 1. Get the Visual Studio Code IDE from : https://code.visualstudio.com/download
 1. Click on the Configuration icon on the bottom left.
 1. Click on **Manage Extensions**.
