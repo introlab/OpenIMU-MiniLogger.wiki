@@ -30,6 +30,11 @@ Pressing any button will lead you to the configuration menu.
 
 `Logging state will toggle ON/OFF`
 
+* 1 hour of logging data = 6.29 MB
+* 1 day of logging data = 151.03 MB
+* 1 week of logging data = 1.03 GB
+* 6 weeks = 6.19 GB
+
 ## Connecting to Computer for File Transfer
 1. Go to the SD Card Menu Item
 1. Press Select Button
