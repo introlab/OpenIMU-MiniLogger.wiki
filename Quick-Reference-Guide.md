@@ -37,6 +37,14 @@ Pressing any button will lead you to the configuration menu.
 
 `SD Card State to be displayed on Status Screen : LOG=connected to device, USB=Connected to PC`
 
+## Shutdown the logger
+1. Go to the Shutdown Menu Item
+1. Press Select Button
+1. Go to the Confirm Menu Item
+1. Press Select Button
+
+`The device will shutdown and display Shutdown Screen. No power is consumed in this mode.`
+
 # Recharging
 * Connect the module to an USB port or charger. The module will charge in max 4-5 hours, depending on the residual charge of the battery. The Mini-Logger charges faster if powered down first since all the available power from USB is used to recharge the battery.
 
