@@ -18,7 +18,7 @@ Pressing any button will lead you to the configuration menu.
 
 # Shutdown Screen
 ![ShutdownScreen](https://github.com/introlab/OpenIMU-MiniLogger/blob/master/docs/images/ShutdownScreen.jpeg)
-* System is shut down when you see this screen. It is not consuming power. The displays shows the version of the system and the MAC address. Future release will include custom identification strings that will be displayed too.
+* System is shut down when you see this screen. It is not consuming power. The e-ink display shows the version of the system and the MAC address. Future release will include custom identification strings that will be displayed too.
 
 # Menu Actions
 
