@@ -24,7 +24,7 @@ Pressing any button will lead you to the configuration menu.
 # Start/Stop Logging Data
 
 # Recharging
-* Connect the module to an USB port or charger. The module will charge in max 4-5 hours, depending on the residual charge of the battery.
+* Connect the module to an USB port or charger. The module will charge in max 4-5 hours, depending on the residual charge of the battery. The Mini-Logger charges faster if powered down first since all the available power from USB is used to recharge the battery.
 
 # Connecting to Computer for File Transfer
 
