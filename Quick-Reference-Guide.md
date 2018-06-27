@@ -19,7 +19,7 @@ Pressing any button will lead you to the configuration menu.
 # Shutdown Screen
 
 
-# Menus
+# Menu Actions
 
 ## Start/Stop Logging Data
 1. Go to the Start/Stop Log Menu Item
