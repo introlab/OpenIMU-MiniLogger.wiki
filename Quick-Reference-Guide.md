@@ -28,7 +28,7 @@ Pressing any button will lead you to the configuration menu.
 1. Go to the Confirm Menu Item
 1. Press Select Button
 
-`Logging state will toggle ON/OFF`
+`Logging state will toggle ON/OFF. A new file with the .oimu extension will be created on the SD card every time the logger is started. Data is synchronized (flushed) at every second.`
 
 * 1 hour of logging data = 6.29 MB
 * 1 day of logging data = 151.03 MB
