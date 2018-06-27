@@ -1,4 +1,4 @@
-This documentation is for the test Arduino firmware. It will be updated with the development of the platform.
+This documentation is intended for testing with the Arduino firmware v0.1. It will be updated with the development of the platform.
 # Status Screen and Buttons
 ![StatusScreen](https://github.com/introlab/OpenIMU-MiniLogger/blob/master/docs/images/StatusScreen.jpeg)
 
@@ -17,7 +17,8 @@ Pressing any button will lead you to the configuration menu.
 * **Back** : Go back a level in the menus. From top level menu, this will lead to status screen.
 
 # Shutdown Screen
-
+![ShutdownScreen](https://github.com/introlab/OpenIMU-MiniLogger/blob/master/docs/images/ShutdownScreen.jpeg)
+* System is shut down when you see this screen. It is not consuming power. The displays shows the version of the system and the MAC address. Future release will include custom identification strings that will be displayed too.
 
 # Menu Actions
 
