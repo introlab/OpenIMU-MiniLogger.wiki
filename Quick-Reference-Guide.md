@@ -21,11 +21,24 @@ Pressing any button will lead you to the configuration menu.
 
 # Menus
 
-# Start/Stop Logging Data
+## Start/Stop Logging Data
+1. Go to the Start/Stop Log Menu Item
+1. Press Select Button
+1. Go to the Confirm Menu Item
+1. Press Select Button
+
+`Logging state will toggle ON/OFF`
+
+## Connecting to Computer for File Transfer
+1. Go to the SD Card Menu Item
+1. Press Select Button
+1. Select PC Item for SD card connection to the PC via USB
+1. Select ESP32 Item for SD card connection to the module
+
+`SD Card State to be displayed on Status Screen : LOG=connected to device, USB=Connected to PC`
 
 # Recharging
 * Connect the module to an USB port or charger. The module will charge in max 4-5 hours, depending on the residual charge of the battery. The Mini-Logger charges faster if powered down first since all the available power from USB is used to recharge the battery.
 
-# Connecting to Computer for File Transfer
-
 # Known Issues
+* The device will reset when connecting to the USB port on Windows.
