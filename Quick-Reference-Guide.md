@@ -13,7 +13,7 @@ Information shown on the status screen :
 Pressing any button will lead you to the configuration menu. 
 * **Up** : Change menu selection up.
 * **Select** : Activate menu selection.
-* **Power / Down** :  If the device is shut down, this will turn on the device by holding the button for 1-2 seconds. The button is also used for the "down" action in the menus. Finally, holding this button more than 12 seconds will perform hard shutdown (battery disconnected from the CPU and system halt).
+* **Power / Down** :  If the device is shut down, this will turn on the device by holding the button for 1-2 seconds. The red LED on top of the screen flashes when the device is in operation. The button is also used for the "down" action in the menus. Finally, holding this button more than 12 seconds will perform **hard reset/shutdown** (battery disconnected from the CPU and system halt). Something will still be displayed on the e-ink screen because it retains it state even when not powered. However, the red LED on top of the screen will stop flashing, indicating that the device is not running.
 * **Back** : Go back a level in the menus. From top level menu, this will lead to status screen.
 
 # Shutdown Screen
