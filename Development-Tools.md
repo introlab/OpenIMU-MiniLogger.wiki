@@ -31,12 +31,13 @@ That's it! You have everything you need. Read the next sections below.
 ## Clone or Download the Project 
 1. Go to your development directory (Ex: dev, work, etc.)
 1. URL: https://github.com/introlab/OpenIMU-MiniLogger.git
-1. Use the **dev** branch for now : 
-`git clone -b dev https://github.com/introlab/OpenIMU-MiniLogger.git`
+1. Use the **master** branch for stable code : 
+`git clone -b master https://github.com/introlab/OpenIMU-MiniLogger.git`
 
 ## Opening the Project
 Using PlatformIO in your favorite IDE :
-1. Open the directory : **OpenIMU-MiniLogger/Firmware** directory.
+1. Open the directory : **OpenIMU-MiniLogger/Firmware-Arduino** directory.
+1.1 Alternatively, you can use the **OpenIMU-MiniLogger/Firmware-IDF** directory. It will soon be the reference firmware.
 1. Build the project using the build button (checkmark icon)
 
 ## First Time Upload (for new boards)
