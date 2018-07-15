@@ -36,8 +36,7 @@ That's it! You have everything you need. Read the next sections below.
 
 ## Opening the Project
 Using PlatformIO in your favorite IDE :
-1. Open the directory : **OpenIMU-MiniLogger/Firmware-Arduino** directory.
-1.1 Alternatively, you can use the **OpenIMU-MiniLogger/Firmware-IDF** directory. It will soon be the reference firmware.
+1. Open the directory : **OpenIMU-MiniLogger/Firmware-Arduino** directory. Alternatively, you can use the **OpenIMU-MiniLogger/Firmware-IDF** directory. It will soon be the reference firmware.
 1. Build the project using the build button (checkmark icon)
 
 ## First Time Upload (for new boards)
