@@ -36,20 +36,15 @@ That's it! You have everything you need. Read the next sections below.
 
 ## Opening the Project
 Using PlatformIO in your favorite IDE :
-1. Open the directory : **OpenIMU-MiniLogger/Firmware-Arduino** directory. Alternatively, you can use the **OpenIMU-MiniLogger/Firmware-IDF** directory. It will soon be the reference firmware.
+1. Open the directory :**OpenIMU-MiniLogger/Firmware-IDF** directory.
 1. Build the project using the build button (checkmark icon)
 
 ## First Time Upload (for new boards)
 1. Make sure the OpenIMU-Minilogger hardware is connected to your USB port.
-1. Uncomment the `//#define FIRSTBOOT` line in the main.cpp file.
-   1. **This is required only the first time we upload the code to a new board.**
 1. Click on **Build** to build the project.
-1. Hold the power button while uploading (you have 12 seconds to upload).
-   1. Click on **Upload** to upload the project to the board. 
-   1. On success, release the power button.
-   1. On failure, redo this step.
-1. Make sure the led is flashing.
-1. Comment the `#define FIRSTBOOT` line again in the main.cpp file.
+1. Put the device on.
+   1. Click on **Upload** to upload the project to the board.
+1. Make sure the led is flashing and the home screen appears.
 1. Follow the **Standard Build & Upload** procedure.
 
 ## Standard Build & Upload
